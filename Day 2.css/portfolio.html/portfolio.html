@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manthan | Portfolio</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #100d10;
+color: white;
+line-height: 1.6;
+}
+
+header {
+background: #171216;
+padding: 20px 7%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top: 0;
+z-index: 10;
+border-bottom: 1px solid #333;
+}
+
+.logo {
+font-size: 25px;
+font-weight: bold;
+}
+
+.logo span {
+color: #ffd43b;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin-left: 22px;
+font-size: 14px;
+}
+
+nav a:hover {
+color: #ffd43b;
+}
+
+section {
+padding: 85px 10%;
+}
+
+.hero {
+min-height: 600px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 40px;
+background: radial-gradient(circle at 80% 30%, #55252b, #100d10 65%);
+}
+
+.hero-content {
+max-width: 600px;
+}
+
+.small {
+color: #ffd43b;
+font-family: monospace;
+margin-bottom: 15px;
+}
+
+h1 {
+font-size: 55px;
+line-height: 1.2;
+}
+
+.highlight {
+background: linear-gradient(90deg, #ffd43b, #a6e36a);
+color: transparent;
+background-clip: text;
+}
+
+.role {
+color: #ffd43b;
+margin: 15px 0;
+font-size: 20px;
+}
+
+p {
+color: #b9adb4;
+margin-top: 12px;
+}
+
+.btn {
+display: inline-block;
+background: #ffd43b;
+color: #171216;
+padding: 12px 22px;
+border-radius: 25px;
+text-decoration: none;
+font-weight: bold;
+margin-top: 25px;
+}
+
+.btn:hover {
+transform: translateY(-3px);
+}
+
+.photo {
+width: 280px;
+height: 330px;
+border: 2px solid #ffd43b;
+border-radius: 25px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 85px;
+font-weight: bold;
+background: #241a20;
+color: #ffd43b;
+}
+
+h2 {
+font-size: 35px;
+margin-bottom: 30px;
+}
+
+.card-container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.card {
+background: #1d171b;
+padding: 25px;
+border: 1px solid #393039;
+border-radius: 15px;
+transition: .3s;
+}
+
+.card:hover {
+transform: translateY(-6px);
+border-color: #ffd43b;
+}
+
+.card h3 {
+color: #ffd43b;
+margin: 12px 0;
+}
+
+.skills {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+.skills span {
+background: #241d22;
+border: 1px solid #493b43;
+padding: 12px 20px;
+border-radius: 10px;
+}
+
+.about-info {
+margin-top: 20px;
+border-top: 1px solid #393039;
+}
+
+.about-info div {
+display: flex;
+justify-content: space-between;
+padding: 15px 0;
+border-bottom: 1px solid #393039;
+gap: 15px;
+}
+
+.about-info span {
+color: #b9adb4;
+}
+
+footer {
+text-align: center;
+padding: 25px;
+background: #171216;
+color: #aaa;
+}
+
+@media(max-width: 768px) {
+header {
+flex-direction: column;
+gap: 15px;
+}
+
+nav {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 12px;
+}
+
+nav a {
+margin: 0;
+}
+
+.hero {
+flex-direction: column-reverse;
+text-align: center;
+}
+
+h1 {
+font-size: 40px;
+}
+
+.photo {
+width: 220px;
+height: 250px;
+}
+
+.card-container {
+grid-template-columns: 1fr;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Manthan<span>.</span></div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+<div class="small">$ whoami</div>
+
+<h1>
+Hi, I'm <span class="highlight">Manthan</span>
+</h1>
+
+<div class="role">Student & Aspiring Developer</div>
+
+<p>
+I'm a passionate student interested in technology,
+web development and creating innovative digital projects.
+I love learning new skills and building useful things.
+</p>
+
+<a href="#contact" class="btn">Contact Me ↗</a>
+<a href="#projects" class="btn">View Projects</a>
+</div>
+
+<div class="photo">M</div>
+
+</section>
+
+<section id="about">
+
+<div class="small">$ cat about.md</div>
+<h2>About Me</h2>
+
+<p>
+Hello! I'm Manthan, a student who loves exploring
+technology, programming and digital innovation.
+
+Currently, I'm learning web development and working
+on creative projects to improve my technical skills.
+</p>
+
+<div class="about-info">
+<div><span>Role</span><b>Student</b></div>
+<div><span>Field</span><b>Computer Engineering</b></div>
+<div><span>Location</span><b>India</b></div>
+<div><span>Interest</span><b>Technology & Coding</b></div>
+<div><span>Goal</span><b>Software Developer</b></div>
+</div>
+
+</section>
+
+<section id="projects">
+
+<div class="small">$ ls ~/projects</div>
+<h2>Featured Projects</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>01. Campus Record</h3>
+<p>
+A college management platform concept
+for attendance and academic records.
+</p>
+</div>
+
+<div class="card">
+<h3>02. VASTRA</h3>
+<p>
+An online marketplace concept for
+digital and physical products.
+</p>
+</div>
+
+<div class="card">
+<h3>03. Portfolio</h3>
+<p>
+My personal portfolio website showcasing
+my skills and projects.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<div class="small">$ tech-stack</div>
+<h2>My Skills</h2>
+
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>C Programming</span>
+<span>Python</span>
+<span>VS Code</span>
+<span>Problem Solving</span>
+</div>
+
+</section>
+
+<section id="education">
+
+<div class="small">$ education</div>
+<h2>Education</h2>
+
+<div class="card">
+<h3>Computer Engineering</h3>
+<p>Undergraduate Student</p>
+<p>Add your college name and academic details here.</p>
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="small">$ say-hello</div>
+<h2>Let's Connect</h2>
+
+<p>
+Have an idea or opportunity?
+Feel free to contact me.
+</p>
+
+<a href="mailto:your-mnthnn.0812@gmail.com" class="btn">
+Send Email ↗
+</a>
+
+</section>
+
+<footer>
+© 2026 Manthan. All Rights Reserved.
+</footer>
+
+</body>
+</html>
